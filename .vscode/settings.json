@@ -1,0 +1,12 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "bais_sqlite_lab.db",
+            "name": "Coding-Challenge-SQLite-Analytics",
+            "group": "SQLite"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
