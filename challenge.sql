@@ -1,5 +1,5 @@
 -- Task 1 - Top 5 Customers by Total Spend --
--- ===============================================================
+-- ==========================================
 SELECT
     c.first_name || ' ' || c.last_name AS customer_full_name,
     ROUND(SUM(oi.quantity * oi.unit_price), 2) AS total_spend
@@ -11,7 +11,7 @@ ORDER BY total_spend DESC
 LIMIT 5;
 
 -- Task 2 - Total Revenue by Category --
--- ==========================================================
+-- =====================================
 SELECT
     p.category,
     ROUND(SUM(oi.quantity * oi.unit_price), 2) AS revenue
@@ -19,3 +19,18 @@ FROM products p
 JOIN order_items oi ON p.id = oi.product_id
 GROUP BY p.category
 ORDER BY revenue DESC;
+
+-- Task 3 - Employees Earning Above Their Department Average --
+-- ============================================================
+SELECT
+    e.first_name,
+    e.last_name,
+    d.name AS department_name,
+    e.salary AS employee_salary,
+    ROUND(AVG(e2.salary), 2) AS department_average
+FROM employees e
+JOIN departments d ON e.department_id = d.id
+JOIN employees e2 ON e.department_id = e2.department_id
+GROUP BY e.id, e.first_name, e.last_name, d.name, e.salary
+HAVING e.salary > AVG(e2.salary)
+ORDER BY d.name, e.salary DESC;
