@@ -1,0 +1,7 @@
+Insights
+- Grocery and Stationary contribute the most minimal revenue by category, suggesting they may be low-performing or low-price product categories
+- Furniture is the second-highest category but generates only about half the revenue of Electronics, suggesting a dependency on this category to drive revenue.
+- The only gold-level customers are located in Tampa, FL. This shows a clustering pattern of high-value customers in a single location, this could potentially be due to opportunities in the area or industries present in the area.
+- Outside of Tampa, only silver or bronze customers exist, suggesting that customer loyalty is less strong the further from the central location of Tampa that you go.
+- In every department, only one employee earns above the average of the department, suggesting that the other employees in the department have a fairly even salary distribution that does not have many outliers.
+- There is a considerable decrease from the top two customers to the rest of the top five customers by revenue, suggesting that most revenue is concentrated among a limited number of individuals. This leaves the company vulnerable if either of these two customers stops purchasing from the company.

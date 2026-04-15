@@ -1,3 +1,6 @@
+-- I used SQLTools and SQLTools SQLite Driver to run this code. --
+-- I validated results by comparing them with the original database where appropriate, checking that joins produced the expected relationships, and confirming that row counts ported correctly (i.e. the top 5 returned only 5 rows) --
+
 -- Task 1 - Top 5 Customers by Total Spend --
 -- ======================================= --
 SELECT
